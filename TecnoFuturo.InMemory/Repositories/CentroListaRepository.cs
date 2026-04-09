@@ -78,6 +78,6 @@ public class CentroListaRepository : ICentroRepository
             throw new InvalidOperationException("El centro tiene profesores asociados");
         }
         
-        return _centros.Remove(id);
+        return _centros.Remove(entidad);
     }
 }

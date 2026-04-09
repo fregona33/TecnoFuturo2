@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "dgSpecHash": "wHnPPpBChWY=",
-  "success": false,
+  "dgSpecHash": "uDBCBy+B0Rc=",
+  "success": true,
   "projectFilePath": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.Console\\TecnoFuturo.Console.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\dam1\\.nuget\\packages\\microsoft.extensions.configuration\\10.0.5\\microsoft.extensions.configuration.10.0.5.nupkg.sha512",
@@ -33,17 +33,5 @@
     "C:\\Users\\dam1\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.5\\microsoft.extensions.primitives.10.0.5.nupkg.sha512",
     "C:\\Users\\dam1\\.nuget\\packages\\system.diagnostics.eventlog\\10.0.5\\system.diagnostics.eventlog.10.0.5.nupkg.sha512"
   ],
-  "logs": [
-    {
-      "code": "NU1605",
-      "level": "Error",
-      "message": "Warning As Error: Detected package downgrade: Microsoft.Extensions.Hosting from 11.0.0-preview.2.26159.112 to 10.0.5. Reference the package directly from the project to select a different version. \r\n TecnoFuturo.Console -> TecnoFuturo.InMemory -> Microsoft.Extensions.Hosting (>= 11.0.0-preview.2.26159.112) \r\n TecnoFuturo.Console -> Microsoft.Extensions.Hosting (>= 10.0.5)",
-      "projectPath": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.Console\\TecnoFuturo.Console.csproj",
-      "filePath": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.Console\\TecnoFuturo.Console.csproj",
-      "libraryId": "Microsoft.Extensions.Hosting",
-      "targetGraphs": [
-        "net10.0"
-      ]
-    }
-  ]
+  "logs": []
 }

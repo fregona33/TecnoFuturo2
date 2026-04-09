@@ -401,7 +401,7 @@
           "dependencies": {
             "Microsoft.Extensions.Hosting": {
               "target": "Package",
-              "version": "[11.0.0-preview.2.26159.112, )"
+              "version": "[10.0.5, )"
             }
           },
           "imports": [
