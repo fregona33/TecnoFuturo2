@@ -1,0 +1,302 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{62D4DD56-DD0E-42F4-BC51-B13E7A1354D2}|TecnoFuturo.Console\\TecnoFuturo.Console.csproj|c:\\users\\dam1\\desktop\\tecnofuturo\\tecnofuturo\\tecnofuturo.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62D4DD56-DD0E-42F4-BC51-B13E7A1354D2}|TecnoFuturo.Console\\TecnoFuturo.Console.csproj|solutionrelative:tecnofuturo.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA95A266-494D-41CB-A4B8-8299CFF3F6A6}|TecnoFuturo.Core\\TecnoFuturo.Core.csproj|c:\\users\\dam1\\desktop\\tecnofuturo\\tecnofuturo\\tecnofuturo.core\\entities\\cicloformativo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA95A266-494D-41CB-A4B8-8299CFF3F6A6}|TecnoFuturo.Core\\TecnoFuturo.Core.csproj|solutionrelative:tecnofuturo.core\\entities\\cicloformativo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87519981-47EE-4663-AD34-EA46A1D19B44}|TecnoFuturo.InMemory\\TecnoFuturo.InMemory.csproj|c:\\users\\dam1\\desktop\\tecnofuturo\\tecnofuturo\\tecnofuturo.inmemory\\repositories\\centrorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87519981-47EE-4663-AD34-EA46A1D19B44}|TecnoFuturo.InMemory\\TecnoFuturo.InMemory.csproj|solutionrelative:tecnofuturo.inmemory\\repositories\\centrorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62D4DD56-DD0E-42F4-BC51-B13E7A1354D2}|TecnoFuturo.Console\\TecnoFuturo.Console.csproj|c:\\users\\dam1\\desktop\\tecnofuturo\\tecnofuturo\\tecnofuturo.console\\tecnofuturo.console.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{62D4DD56-DD0E-42F4-BC51-B13E7A1354D2}|TecnoFuturo.Console\\TecnoFuturo.Console.csproj|solutionrelative:tecnofuturo.console\\tecnofuturo.console.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87519981-47EE-4663-AD34-EA46A1D19B44}|TecnoFuturo.InMemory\\TecnoFuturo.InMemory.csproj|c:\\users\\dam1\\desktop\\tecnofuturo\\tecnofuturo\\tecnofuturo.inmemory\\tecnofuturo.inmemory.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{87519981-47EE-4663-AD34-EA46A1D19B44}|TecnoFuturo.InMemory\\TecnoFuturo.InMemory.csproj|solutionrelative:tecnofuturo.inmemory\\tecnofuturo.inmemory.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87519981-47EE-4663-AD34-EA46A1D19B44}|TecnoFuturo.InMemory\\TecnoFuturo.InMemory.csproj|c:\\users\\dam1\\desktop\\tecnofuturo\\tecnofuturo\\tecnofuturo.inmemory\\repositories\\alumnorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87519981-47EE-4663-AD34-EA46A1D19B44}|TecnoFuturo.InMemory\\TecnoFuturo.InMemory.csproj|solutionrelative:tecnofuturo.inmemory\\repositories\\alumnorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA95A266-494D-41CB-A4B8-8299CFF3F6A6}|TecnoFuturo.Core\\TecnoFuturo.Core.csproj|c:\\users\\dam1\\desktop\\tecnofuturo\\tecnofuturo\\tecnofuturo.core\\tecnofuturo.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DA95A266-494D-41CB-A4B8-8299CFF3F6A6}|TecnoFuturo.Core\\TecnoFuturo.Core.csproj|solutionrelative:tecnofuturo.core\\tecnofuturo.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62D4DD56-DD0E-42F4-BC51-B13E7A1354D2}|TecnoFuturo.Console\\TecnoFuturo.Console.csproj|c:\\users\\dam1\\desktop\\tecnofuturo\\tecnofuturo\\tecnofuturo.console\\helpers\\leer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62D4DD56-DD0E-42F4-BC51-B13E7A1354D2}|TecnoFuturo.Console\\TecnoFuturo.Console.csproj|solutionrelative:tecnofuturo.console\\helpers\\leer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA95A266-494D-41CB-A4B8-8299CFF3F6A6}|TecnoFuturo.Core\\TecnoFuturo.Core.csproj|c:\\users\\dam1\\desktop\\tecnofuturo\\tecnofuturo\\tecnofuturo.core\\validators\\centrovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA95A266-494D-41CB-A4B8-8299CFF3F6A6}|TecnoFuturo.Core\\TecnoFuturo.Core.csproj|solutionrelative:tecnofuturo.core\\validators\\centrovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA95A266-494D-41CB-A4B8-8299CFF3F6A6}|TecnoFuturo.Core\\TecnoFuturo.Core.csproj|c:\\users\\dam1\\desktop\\tecnofuturo\\tecnofuturo\\tecnofuturo.core\\helpers\\iinfodetallada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA95A266-494D-41CB-A4B8-8299CFF3F6A6}|TecnoFuturo.Core\\TecnoFuturo.Core.csproj|solutionrelative:tecnofuturo.core\\helpers\\iinfodetallada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA95A266-494D-41CB-A4B8-8299CFF3F6A6}|TecnoFuturo.Core\\TecnoFuturo.Core.csproj|c:\\users\\dam1\\desktop\\tecnofuturo\\tecnofuturo\\tecnofuturo.core\\entities\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA95A266-494D-41CB-A4B8-8299CFF3F6A6}|TecnoFuturo.Core\\TecnoFuturo.Core.csproj|solutionrelative:tecnofuturo.core\\entities\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Extensiones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Turno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Modulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Profesor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\CicloFormativo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Leer.cs",
+              "DocumentMoniker": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.Console\\Helpers\\Leer.cs",
+              "RelativeDocumentMoniker": "TecnoFuturo.Console\\Helpers\\Leer.cs",
+              "ToolTip": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.Console\\Helpers\\Leer.cs",
+              "RelativeToolTip": "TecnoFuturo.Console\\Helpers\\Leer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T17:34:59.357Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TecnoFuturo.InMemory.csproj",
+              "DocumentMoniker": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.InMemory\\TecnoFuturo.InMemory.csproj",
+              "RelativeDocumentMoniker": "TecnoFuturo.InMemory\\TecnoFuturo.InMemory.csproj",
+              "ToolTip": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.InMemory\\TecnoFuturo.InMemory.csproj",
+              "RelativeToolTip": "TecnoFuturo.InMemory\\TecnoFuturo.InMemory.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-09T17:42:13.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TecnoFuturo.Core.csproj",
+              "DocumentMoniker": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.Core\\TecnoFuturo.Core.csproj",
+              "RelativeDocumentMoniker": "TecnoFuturo.Core\\TecnoFuturo.Core.csproj",
+              "ToolTip": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.Core\\TecnoFuturo.Core.csproj",
+              "RelativeToolTip": "TecnoFuturo.Core\\TecnoFuturo.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-09T17:42:07.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TecnoFuturo.Console.csproj",
+              "DocumentMoniker": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.Console\\TecnoFuturo.Console.csproj",
+              "RelativeDocumentMoniker": "TecnoFuturo.Console\\TecnoFuturo.Console.csproj",
+              "ToolTip": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.Console\\TecnoFuturo.Console.csproj",
+              "RelativeToolTip": "TecnoFuturo.Console\\TecnoFuturo.Console.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-09T17:41:43.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CentroRepository.cs",
+              "DocumentMoniker": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.InMemory\\Repositories\\CentroRepository.cs",
+              "RelativeDocumentMoniker": "TecnoFuturo.InMemory\\Repositories\\CentroRepository.cs",
+              "ToolTip": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.InMemory\\Repositories\\CentroRepository.cs",
+              "RelativeToolTip": "TecnoFuturo.InMemory\\Repositories\\CentroRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T17:33:29.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AlumnoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.InMemory\\Repositories\\AlumnoRepository.cs",
+              "RelativeDocumentMoniker": "TecnoFuturo.InMemory\\Repositories\\AlumnoRepository.cs",
+              "ToolTip": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.InMemory\\Repositories\\AlumnoRepository.cs",
+              "RelativeToolTip": "TecnoFuturo.InMemory\\Repositories\\AlumnoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T17:33:21.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.Console\\Program.cs",
+              "RelativeDocumentMoniker": "TecnoFuturo.Console\\Program.cs",
+              "ToolTip": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.Console\\Program.cs",
+              "RelativeToolTip": "TecnoFuturo.Console\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T17:31:43.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CicloFormativo.cs",
+              "DocumentMoniker": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.Core\\Entities\\CicloFormativo.cs",
+              "RelativeDocumentMoniker": "TecnoFuturo.Core\\Entities\\CicloFormativo.cs",
+              "ToolTip": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.Core\\Entities\\CicloFormativo.cs",
+              "RelativeToolTip": "TecnoFuturo.Core\\Entities\\CicloFormativo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T17:32:07.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CentroValidator.cs",
+              "DocumentMoniker": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.Core\\Validators\\CentroValidator.cs",
+              "RelativeDocumentMoniker": "TecnoFuturo.Core\\Validators\\CentroValidator.cs",
+              "ToolTip": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.Core\\Validators\\CentroValidator.cs",
+              "RelativeToolTip": "TecnoFuturo.Core\\Validators\\CentroValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T17:33:14.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IInfoDetallada.cs",
+              "DocumentMoniker": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.Core\\Helpers\\IInfoDetallada.cs",
+              "RelativeDocumentMoniker": "TecnoFuturo.Core\\Helpers\\IInfoDetallada.cs",
+              "ToolTip": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.Core\\Helpers\\IInfoDetallada.cs",
+              "RelativeToolTip": "TecnoFuturo.Core\\Helpers\\IInfoDetallada.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T17:32:15.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Alumno.cs",
+              "DocumentMoniker": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.Core\\Entities\\Alumno.cs",
+              "RelativeDocumentMoniker": "TecnoFuturo.Core\\Entities\\Alumno.cs",
+              "ToolTip": "C:\\Users\\dam1\\Desktop\\TecnoFuturo\\TecnoFuturo\\TecnoFuturo.Core\\Entities\\Alumno.cs",
+              "RelativeToolTip": "TecnoFuturo.Core\\Entities\\Alumno.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T17:32:06.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Extensiones.cs",
+              "DocumentMoniker": "C:\\Users\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Extensiones.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Extensiones.cs",
+              "ToolTip": "C:\\Users\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Extensiones.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Extensiones.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:04:10.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Turno.cs",
+              "DocumentMoniker": "C:\\Users\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Turno.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Turno.cs",
+              "ToolTip": "C:\\Users\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Turno.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Turno.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T15:43:43.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Program.cs",
+              "ToolTip": "C:\\Users\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Program.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Program.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAiwD8AAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T15:43:07.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Modulo.cs",
+              "DocumentMoniker": "C:\\Users\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Modulo.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Modulo.cs",
+              "ToolTip": "C:\\Users\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Modulo.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Modulo.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T15:45:05.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Alumno.cs",
+              "DocumentMoniker": "C:\\Users\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Alumno.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Alumno.cs",
+              "ToolTip": "C:\\Users\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Alumno.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Alumno.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAiwBYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T15:57:24.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Profesor.cs",
+              "DocumentMoniker": "C:\\Users\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Profesor.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Profesor.cs",
+              "ToolTip": "C:\\Users\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Profesor.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\Profesor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T15:55:49.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CicloFormativo.cs",
+              "DocumentMoniker": "C:\\Users\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\CicloFormativo.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\CicloFormativo.cs",
+              "ToolTip": "C:\\Users\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\CicloFormativo.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\profe\\source\\repos\\TecnoFuturo\\TecnoFuturo\\CicloFormativo.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwAQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T15:46:14.037Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
